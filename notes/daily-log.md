@@ -17,3 +17,4 @@
 - 2026-11-30: second check-in.
 - 2026-11-30: third check-in.
 - 2026-11-30: fourth check-in.
+- 2026-12-01: first check-in.

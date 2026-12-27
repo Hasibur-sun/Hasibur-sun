@@ -1,65 +1,49 @@
-<div align="center">
+<img src="assets/medieval/banner.gif" alt="Hasibur Rahman Sun. Pixel art of a man standing beside a white car on a pier while waves break against it." width="100%">
 
-<img src="assets/space-banner.svg" alt="SEE YOU, SPACE CODER. Building in the digital frontier. Player HASIBUR-SUN, CSE student and developer from Bangladesh, status online." width="100%">
+<br>
 
-<img src="assets/retro-hud.svg" alt="Player status: online. Current mission: building and exploring." width="100%">
+<img src="assets/medieval/initial-b.svg" alt="B" width="84" align="left">y trade a builder, by study a scholar: a fourth-year Computer Science & Engineering student at United International University, Dhaka. I practise the crafts of UI/UX, web and machine learning, carry ideas from zero to shipped, and own every step of the road. Thus far: a live client shop and 10+ live web projects.
 
-<a href="https://hasibur-sun.github.io/"><img src="assets/button-portfolio.svg" alt="[ OPEN PERSONAL PORTFOLIO ]" width="360"></a>
+[Portfolio](https://hasibur-sun.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/hasibur-rahman-sun/)
 
-</div>
+<br clear="left">
 
-<img src="assets/h-profile.svg" alt="PLAYER PROFILE" width="100%">
+<h3><img src="assets/medieval/heading-work.svg" alt="Chosen Works" height="31"></h3>
 
-<img src="assets/player-profile.svg" alt="Player card. Class: engineering explorer. Region: Bangladesh. Interests: AI, software, databases, web. Status: learning and building." width="100%">
+**[Smol](https://smol.smolbd.workers.dev/)**: A merchant's shop for handmade jewellery, with stock, cart, bKash and cash on delivery.<br>
+<sub>Client project, Cloudflare Workers</sub>
 
-A CSE student from Bangladesh, learning by building. Mostly AI and machine learning, web, Android, databases and algorithms, with a habit of poking at whatever language or tool looks interesting next.
+**[Moonsnap](https://moonsnap.pages.dev)**: Photo journals upon a 3D bookshelf, with bending pages and on-device photo cutouts.<br>
+<sub>JavaScript, CSS 3D, ONNX Runtime</sub>
 
-Still exploring. Still experimenting. Still chasing the next interesting problem. And when the screen is off: ideas, side projects, things made by hand.
+**[Nokshi](https://hasibur-sun.github.io/Nokshi/)**: A photo editor for alpona, lace, cross-stitch and Bangla lettering. No photo ever leaves the browser.<br>
+<sub>JavaScript, TensorFlow.js</sub>
 
-<img src="assets/h-inventory.svg" alt="PLAYER INVENTORY" width="100%">
+**[Suto](https://hasibur-sun.github.io/Suto-/)**: A loom in the browser: write a few short rules, and a Jamdani-style pattern is woven.<br>
+<sub>JavaScript, Canvas, generative geometry</sub>
 
-<img src="assets/player-inventory.svg" alt="Inventory. Actively building with: Python, TypeScript, React, FastAPI, PyTorch, Gemini API. Project experience: Kotlin with Jetpack Compose, Room, EfficientNet transfer learning, HTML CSS JavaScript, CSP search algorithms, Git. Exploring: C and C++, Java, Dart, SQL and DBMS design, RAG with ChromaDB, prompt engineering." width="100%">
+**[My Jhalokathi](https://hasibur-sun.github.io/MyJhalokathi/)**: A traveller's guide to my hometown, in Bangla and English, that works offline.<br>
+<sub>PWA, OpenStreetMap</sub>
 
-<img src="assets/h-missions.svg" alt="ACTIVE MISSIONS / PROJECT ARCHIVE" width="100%">
+**[ImBroke](https://hasibur-sun.github.io/ImBroke/)**: A doodled ledger of taka: what is earned, spent, lent and owed.<br>
+<sub>JavaScript, Firebase</sub>
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/Hasibur-sun/crop-guardian"><img src="assets/mission-crop-guardian.svg" alt="Mission 01: Crop Guardian. Agricultural AI with Gemini, PyTorch, FastAPI and React. Public beta." width="100%"></a></td>
-<td width="50%"><a href="https://github.com/Hasibur-sun/garbage-classification-efficientnet"><img src="assets/mission-garbage-classification-efficientnet.svg" alt="Mission 02: Garbage Classifier. EfficientNet-B6 image classification, 94.18 percent test accuracy." width="100%"></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Hasibur-sun/Intelligent-Sudoku-Solver-CSP"><img src="assets/mission-intelligent-sudoku-solver-csp.svg" alt="Mission 03: Intelligent Sudoku Solver. Constraint satisfaction with AC-3 and MRV in Python." width="100%"></a></td>
-<td width="50%"><a href="https://github.com/Hasibur-sun/minimal-android-noteapk"><img src="assets/mission-minimal-android-noteapk.svg" alt="Mission 04: Minimal Notes. Android prototype in Kotlin, Compose and Room." width="100%"></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Hasibur-sun/lazy-pad"><img src="assets/mission-lazy-pad.svg" alt="Mission 05: lazy-pad. Turns a Bluetooth gamepad into a mouse and remote." width="100%"></a></td>
-<td width="50%" valign="middle" align="center"><sub>More signals in the <a href="https://github.com/Hasibur-sun?tab=repositories">full archive</a>.</sub></td>
-</tr>
-</table>
+**[Crop Guardian](https://github.com/Hasibur-sun/crop-guardian)**: A physician for ailing crops, in English and Bangla. 99.5% test accuracy on 13 potato and tomato classes.<br>
+**Hackathon finalist, AI Builders Congress, Bangladesh**<br>
+<sub>React, TypeScript, FastAPI, PyTorch, ChromaDB</sub>
 
-<img src="assets/h-stats.svg" alt="PLAYER STATISTICS" width="100%">
+**[Garbage Classification](https://github.com/Hasibur-sun/garbage-classification-efficientnet)**: Sorts the realm's waste, by photo, into 10 classes. 94.18% accuracy on 1,839 held-out images.<br>
+<sub>PyTorch, EfficientNet-B6, scikit-learn, Gradio</sub>
 
-<img src="assets/generated/stats.svg" alt="Player statistics from live GitHub data: contributions, streaks, public repositories and top languages." width="100%">
+<br>
 
-<img src="assets/generated/contributions.svg" alt="Pixelated 8-bit contribution graph for the last 12 months, built from real GitHub contribution data." width="100%">
+<h3><img src="assets/medieval/heading-skills.svg" alt="Crafts &amp; Tools" height="25"></h3>
 
-<sub>Stats and the heatmap are generated from the GitHub API by a scheduled workflow (<a href="scripts/pixel_stats.py"><code>scripts/pixel_stats.py</code></a>). Nothing is hand-typed.</sub>
+**Design** &nbsp; Figma, Canva, interface design, responsive design, CSS animation<br>
+**Languages** &nbsp; Python, JavaScript, TypeScript, SQL, PHP, Kotlin, Java, C/C++<br>
+**Web and data** &nbsp; React, FastAPI, Node.js, PostgreSQL, MySQL, Firebase, Docker, Git<br>
+**Machine learning** &nbsp; PyTorch, transfer learning, RAG, OpenCV, MediaPipe, Gemini API
 
-<img src="assets/h-achievements.svg" alt="ACHIEVEMENTS" width="100%">
+<br>
 
-<img src="assets/pixel-trophy.svg" alt="Achievements unlocked: first commit, AI builder, full stack explorer, project shipper." width="100%">
-
-<img src="assets/pixel-terminal.svg" alt="Engineering logbook. Active: AI and ML, tooling. Logged: algorithms, Android. Studying: databases and DSA." width="100%">
-
-<table>
-<tr>
-<td width="50%"><img src="assets/next-destination.svg" alt="Next destination: master the fundamentals, build intelligent systems, explore new technologies, turn ideas into real projects. Mission status: ongoing." width="100%"></td>
-<td width="50%"><img src="assets/soundtrack.svg" alt="Current soundtrack: midnight jazz, neon streets, endless code." width="100%"></td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="assets/signature.svg" alt="Not at the destination yet. Just enjoying the journey through the digital frontier. SEE YOU, SPACE CODER." width="100%">
-
-</div>
+<p align="center"><img src="assets/medieval/ornament.svg" alt="" width="322"><br><sub><i>Here endeth the scroll. Fare thee well, traveller.</i></sub></p>

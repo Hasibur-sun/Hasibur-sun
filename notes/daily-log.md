@@ -101,3 +101,4 @@
 - 2026-12-31: first check-in.
 - 2026-12-31: second check-in.
 - 2026-12-31: third check-in.
+- 2027-01-01: first check-in. Happy new year!
